@@ -1,4 +1,3 @@
-
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import { GoogleAnalytics } from '@next/third-parties/google';
@@ -54,7 +53,7 @@ export default function RootLayout({
     <html lang="pt-BR">
       <body className={inter.className}>
         {children}
-        <GoogleAnalytics gaId="G-530888440" />
+        <GoogleAnalytics gaId="G-FCKNYM9JZZ" />
       </body>
     </html>
   );
